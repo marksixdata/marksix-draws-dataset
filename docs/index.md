@@ -1,5 +1,59 @@
 # Mark Six Draw Dataset | 六合彩开奖数据集
 
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Dataset",
+  "name": "Macau and Hong Kong Mark Six Draw History Dataset",
+  "alternateName": "澳门与香港六合彩历史开奖数据集",
+  "description": "Complete draw history of Macau Mark Six and Hong Kong Mark Six lotteries from 2020 to the present, updated after every draw. Each record contains the issue number, draw date and time, six main numbers and the special number (1-49), plus each number's Chinese zodiac, wave colour (red/blue/green) and five-element attribute. Provided as CSV and JSON for statistical research and data analysis. 澳门六合彩与香港六合彩自2020年至今的完整开奖记录，每期开奖后追加更新；每条记录含期号、开奖日期与时间、6个平码与1个特码（1-49），以及每个号码的生肖、波色与五行属性，提供CSV与JSON两种格式。",
+  "url": "https://marksixdata.github.io/marksix-draws-dataset/",
+  "identifier": "https://doi.org/10.5281/zenodo.24459524",
+  "sameAs": [
+    "https://doi.org/10.5281/zenodo.24459524",
+    "https://github.com/marksixdata/marksix-draws-dataset",
+    "https://www.kaggle.com/datasets/marksixdata/macau-and-hong-kong-mark-six-draw-history",
+    "https://huggingface.co/datasets/marksixdata/marksix-draws"
+  ],
+  "creator": {
+    "@type": "Organization",
+    "name": "彩友圈 CaiYouQuan",
+    "url": "https://cyq369.com"
+  },
+  "license": "https://creativecommons.org/licenses/by/4.0/",
+  "temporalCoverage": "2020-01-02/..",
+  "spatialCoverage": "Macau and Hong Kong",
+  "keywords": ["Mark Six", "Macau lottery", "Hong Kong lottery", "draw history", "lottery statistics", "六合彩", "开奖记录"],
+  "dateModified": "{{ site.time | date_to_xmlschema }}",
+  "distribution": [
+    {
+      "@type": "DataDownload",
+      "name": "Macau Mark Six draws (CSV)",
+      "encodingFormat": "text/csv",
+      "contentUrl": "https://raw.githubusercontent.com/marksixdata/marksix-draws-dataset/main/data/macau.csv"
+    },
+    {
+      "@type": "DataDownload",
+      "name": "Macau Mark Six draws (JSON)",
+      "encodingFormat": "application/json",
+      "contentUrl": "https://raw.githubusercontent.com/marksixdata/marksix-draws-dataset/main/data/macau.json"
+    },
+    {
+      "@type": "DataDownload",
+      "name": "Hong Kong Mark Six draws (CSV)",
+      "encodingFormat": "text/csv",
+      "contentUrl": "https://raw.githubusercontent.com/marksixdata/marksix-draws-dataset/main/data/hkjc.csv"
+    },
+    {
+      "@type": "DataDownload",
+      "name": "Hong Kong Mark Six draws (JSON)",
+      "encodingFormat": "application/json",
+      "contentUrl": "https://raw.githubusercontent.com/marksixdata/marksix-draws-dataset/main/data/hkjc.json"
+    }
+  ]
+}
+</script>
+
 澳门六合彩与香港六合彩的历史开奖记录，CSV + JSON 两种格式，每期开奖后追加更新。本页说明数据集的字段、来源、更新频率与下载方式；统计方法与算例见[工具文档](tools.html)。
 
 ## 数据概况
