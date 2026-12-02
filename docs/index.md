@@ -13,7 +13,8 @@
     "https://doi.org/10.5281/zenodo.24459524",
     "https://github.com/marksixdata/marksix-draws-dataset",
     "https://www.kaggle.com/datasets/marksixdata/macau-and-hong-kong-mark-six-draw-history",
-    "https://huggingface.co/datasets/marksixdata/marksix-draws"
+    "https://huggingface.co/datasets/marksixdata/marksix-draws",
+    "https://doi.org/10.6084/m9.figshare.35187046"
   ],
   "creator": {
     "@type": "Organization",
