@@ -4,7 +4,7 @@
 
 Complete historical draw results for Macau Mark Six and Hong Kong Mark Six, in CSV and JSON, updated after every draw.
 
-**数据来源 / Source:** [彩友圈 CaiYouQuan](https://cyq369.com) — 澳门/香港六合彩开奖、走势与心水社区。
+**数据来源 / Source:** [彩友圈 CaiYouQuan](https://370369.com) — 澳门/香港六合彩开奖、走势与心水社区。
 
 ## 数据内容 / Contents
 
@@ -56,7 +56,7 @@ print(latest['issue'], latest['numbers'], '+', latest['special'])
 使用本数据集时请注明来源：
 Please cite the source when using this dataset:
 
-> 数据来源：彩友圈 https://cyq369.com
+> 数据来源：彩友圈 https://370369.com
 
 ## 许可 / License
 

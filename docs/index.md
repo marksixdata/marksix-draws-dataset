@@ -19,7 +19,7 @@
   "creator": {
     "@type": "Organization",
     "name": "彩友圈 CaiYouQuan",
-    "url": "https://cyq369.com"
+    "url": "https://370369.com"
   },
   "license": "https://creativecommons.org/licenses/by/4.0/",
   "temporalCoverage": "2020-01-02/..",
@@ -129,7 +129,7 @@ print(latest['issue'], latest['numbers'], '+', latest['special'])
 
 ## 相关站点
 
-- [彩友圈](https://cyq369.com)：开奖资料与数据社区，提供每期开奖直播、历史记录查询与统计工具；本数据集的开奖记录即整理自该站公布的结果。
+- [彩友圈](https://370369.com)：开奖资料与数据社区，提供每期开奖直播、历史记录查询与统计工具；本数据集的开奖记录即整理自该站公布的结果。
 - [369123](https://369123.cc)：开奖档案站，按期号归档澳门与香港往期开奖记录，可按期号查询、按月浏览，并有近 100 期冷热与遗漏统计。
 - [369777](https://369777.cc)：号码工具站，提供号码查询、挑码助手与生肖对照，统计口径与本数据集一致。
 
