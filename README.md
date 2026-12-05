@@ -1,7 +1,7 @@
 ---
 datapackage:
-  title: Mark Six Draw Dataset (Macau & Hong Kong Lottery Draw Results)
-  description: Complete historical public draw records for Macau Mark Six (2454 draws, 2020-03-07 to 2026-12-05) and Hong Kong Mark Six (812 draws, 2020-01-02 to 2026-12-05), in CSV and JSON. Each record contains issue number, date, six main numbers, special number, and per-number zodiac, colour wave and five-element attributes. Updated after each draw. Homepage: https://marksixdata.github.io/marksix-draws-dataset/ Statistics: https://369777.cc/statistics.html
+  title: "Mark Six Draw Dataset (Macau & Hong Kong Lottery Draw Results)"
+  description: "Complete historical public draw records for Macau Mark Six (2454 draws, 2020-03-07 to 2026-12-05) and Hong Kong Mark Six (812 draws, 2020-01-02 to 2026-12-05), in CSV and JSON. Each record contains issue number, date, six main numbers, special number, and per-number zodiac, colour wave and five-element attributes. Updated after each draw. Homepage https://marksixdata.github.io/marksix-draws-dataset/ Statistics https://369777.cc/statistics.html"
   created: 2026-12-06
   updated: 2026-12-06
   licenses:
@@ -17,19 +17,19 @@ datapackage:
   resources:
     - name: macau-csv
       title: Macau Mark Six draw results (CSV)
-      description: 2454 Macau draws, 2020-03-07 to 2026-12-05. Fields issue, date, n1-n6, special, zodiac, colour wave, five elements.
+      description: "2454 Macau draws, 2020-03-07 to 2026-12-05. Fields issue, date, n1-n6, special, zodiac, colour wave, five elements."
       path: data/macau.csv
     - name: macau-json
       title: Macau Mark Six draw results (JSON)
-      description: 2454 Macau draws, 2020-03-07 to 2026-12-05, JSON version of macau.csv.
+      description: "2454 Macau draws, 2020-03-07 to 2026-12-05, JSON version of macau.csv."
       path: data/macau.json
     - name: hkjc-csv
       title: Hong Kong Mark Six draw results (CSV)
-      description: 812 Hong Kong draws, 2020-01-02 to 2026-12-05. Fields issue, date, n1-n6, special, zodiac, colour wave, five elements.
+      description: "812 Hong Kong draws, 2020-01-02 to 2026-12-05. Fields issue, date, n1-n6, special, zodiac, colour wave, five elements."
       path: data/hkjc.csv
     - name: hkjc-json
       title: Hong Kong Mark Six draw results (JSON)
-      description: 812 Hong Kong draws, 2020-01-02 to 2026-12-05, JSON version of hkjc.csv.
+      description: "812 Hong Kong draws, 2020-01-02 to 2026-12-05, JSON version of hkjc.csv."
       path: data/hkjc.json
 ---
 
