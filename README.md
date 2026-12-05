@@ -1,24 +1,63 @@
-# Mark Six Draw Dataset | 六合彩开奖数据集
+---
+datapackage:
+  title: Mark Six Draw Dataset (Macau & Hong Kong Lottery Draw Results)
+  description: Complete historical public draw records for Macau Mark Six (2454 draws, 2020-03-07 to 2026-12-05) and Hong Kong Mark Six (812 draws, 2020-01-02 to 2026-12-05), in CSV and JSON. Each record contains issue number, date, six main numbers, special number, and per-number zodiac, colour wave and five-element attributes. Updated after each draw. Homepage: https://marksixdata.github.io/marksix-draws-dataset/ Statistics: https://369777.cc/statistics.html
+  created: 2026-12-06
+  updated: 2026-12-06
+  licenses:
+    - path: https://creativecommons.org/licenses/by/4.0/
+      title: Creative Commons Attribution 4.0 International (CC BY 4.0)
+  sources:
+    - path: https://cyq369.com
+      title: CaiYouQuan (cyq369.com) - Macau & Hong Kong Mark Six draw records source
+    - path: https://369777.cc/statistics.html
+      title: Mark Six draw statistics page
+    - path: https://marksixdata.github.io/marksix-draws-dataset/
+      title: Mark Six Draw Dataset homepage
+  resources:
+    - name: macau-csv
+      title: Macau Mark Six draw results (CSV)
+      description: 2454 Macau draws, 2020-03-07 to 2026-12-05. Fields issue, date, n1-n6, special, zodiac, colour wave, five elements.
+      path: data/macau.csv
+    - name: macau-json
+      title: Macau Mark Six draw results (JSON)
+      description: 2454 Macau draws, 2020-03-07 to 2026-12-05, JSON version of macau.csv.
+      path: data/macau.json
+    - name: hkjc-csv
+      title: Hong Kong Mark Six draw results (CSV)
+      description: 812 Hong Kong draws, 2020-01-02 to 2026-12-05. Fields issue, date, n1-n6, special, zodiac, colour wave, five elements.
+      path: data/hkjc.csv
+    - name: hkjc-json
+      title: Hong Kong Mark Six draw results (JSON)
+      description: 812 Hong Kong draws, 2020-01-02 to 2026-12-05, JSON version of hkjc.csv.
+      path: data/hkjc.json
+---
 
-澳门六合彩（Macau Mark Six）与香港六合彩（Hong Kong Mark Six）的完整历史开奖数据，CSV + JSON 两种格式，持续更新。
+# Mark Six Draw Dataset 六合彩开奖数据集
 
-Complete historical draw results for Macau Mark Six and Hong Kong Mark Six, in CSV and JSON, updated after every draw.
-
-**数据来源 / Source:** [彩友圈 CaiYouQuan](https://cyq369.com) — 澳门/香港六合彩开奖、走势与心水社区。
+澳门六合彩与香港六合彩历史开奖数据集：每期开奖号码与号码属性（生肖/波色/五行），CSV 与 JSON 两种格式，每期开奖后更新。
+Macau & Hong Kong Mark Six historical draw results: numbers and per-number attributes (zodiac / wave colour / five elements) in CSV and JSON, updated after each draw.
 
 ## 数据内容 / Contents
 
-| 文件 File | 彩种 Lottery | 期数 Draws | 范围 Range |
-|---|---|---|---|
-| `data/macau.csv` / `data/macau.json` | 澳门六合彩 Macau Mark Six | 2445 | 2020067 – 2026330 |
-| `data/hkjc.csv` / `data/hkjc.json` | 香港六合彩 Hong Kong Mark Six | 808 | 2020001 – 2026124 |
+| 文件 File | 内容 Content | 记录 Records |
+|---|---|---|
+| `data/macau.csv` / `data/macau.json` | 澳门六合彩开奖记录 Macau draws | 2,454 期 (2020-03-07 ~ 2026-12-05) |
+| `data/hkjc.csv` / `data/hkjc.json` | 香港六合彩开奖记录 Hong Kong draws | 812 期 (2020-01-02 ~ 2026-12-05) |
 
-更新频率：澳门每晚开奖后、香港每期开奖后同步追加。
-Update frequency: appended after each Macau (nightly) and Hong Kong draw.
+## 在线预览 / Preview
+
+- 数据集主页 Dataset homepage: https://marksixdata.github.io/marksix-draws-dataset/
+- 开奖统计 Statistics: https://369777.cc/statistics.html
+
+## 下载 / Download
+
+- macau.csv: https://raw.githubusercontent.com/marksixdata/marksix-draws-dataset/main/data/macau.csv
+- macau.json: https://raw.githubusercontent.com/marksixdata/marksix-draws-dataset/main/data/macau.json
+- hkjc.csv: https://raw.githubusercontent.com/marksixdata/marksix-draws-dataset/main/data/hkjc.csv
+- hkjc.json: https://raw.githubusercontent.com/marksixdata/marksix-draws-dataset/main/data/hkjc.json
 
 ## 字段说明 / Fields
-
-JSON 每条记录 / Each JSON record:
 
 | 字段 Field | 说明 Description |
 |---|---|
@@ -54,6 +93,7 @@ print(latest['issue'], latest['numbers'], '+', latest['special'])
 ## 引用 / Citation
 
 使用本数据集时请注明来源：
+
 Please cite the source when using this dataset:
 
 > 数据来源：彩友圈 https://cyq369.com
