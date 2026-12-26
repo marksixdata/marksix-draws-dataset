@@ -1,11 +1,11 @@
 ---
 title: Mark Six Draw Dataset
-description: 3,266 Macau & Hong Kong Mark Six draw records in CSV/JSON (CC BY 4.0)
+description: 3,295 Macau & Hong Kong (2,475 Macau and 820 Hong Kong) Mark Six draw records in CSV/JSON (CC BY 4.0)
 ---
 
 # Mark Six Draw Dataset
 
-3,266 Macau & Hong Kong Mark Six （六合彩） historical draw records in CSV and JSON, updated after each draw. Licensed under CC BY 4.0.
+3,295 Macau & Hong Kong (2,475 Macau and 820 Hong Kong) Mark Six （六合彩） historical draw records in CSV and JSON, updated after each draw. Licensed under CC BY 4.0.
 
 ## Data files
 
