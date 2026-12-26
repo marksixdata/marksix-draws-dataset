@@ -1,9 +1,9 @@
 ---
 datapackage:
   title: "Mark Six Draw Dataset (Macau & Hong Kong Lottery Draw Results)"
-  description: "Complete historical public draw records for Macau Mark Six (2454 draws, 2020-03-07 to 2026-12-05) and Hong Kong Mark Six (812 draws, 2020-01-02 to 2026-12-05), in CSV and JSON. Each record contains issue number, date, six main numbers, special number, and per-number zodiac, colour wave and five-element attributes. Updated after each draw. Homepage https://marksixdata.github.io/marksix-draws-dataset/ Statistics https://369777.cc/statistics.html"
+  description: "Complete historical public draw records for Macau Mark Six (2475 draws, 2020-03-07 to 2026-12-26) and Hong Kong Mark Six (820 draws, 2020-01-02 to 2026-12-24), in CSV and JSON. Each record contains issue number, date, six main numbers, special number, and per-number zodiac, colour wave and five-element attributes. Updated after each draw. Homepage https://marksixdata.github.io/marksix-draws-dataset/ Statistics https://369777.cc/statistics.html"
   created: 2026-12-06
-  updated: 2026-12-06
+  updated: 2026-12-26
   licenses:
     - path: https://creativecommons.org/licenses/by/4.0/
       title: Creative Commons Attribution 4.0 International (CC BY 4.0)
@@ -17,19 +17,19 @@ datapackage:
   resources:
     - name: macau-csv
       title: Macau Mark Six draw results (CSV)
-      description: "2454 Macau draws, 2020-03-07 to 2026-12-05. Fields issue, date, n1-n6, special, zodiac, colour wave, five elements."
+      description: "2475 Macau draws, 2020-03-07 to 2026-12-26. Fields issue, date, n1-n6, special, zodiac, colour wave, five elements."
       path: data/macau.csv
     - name: macau-json
       title: Macau Mark Six draw results (JSON)
-      description: "2454 Macau draws, 2020-03-07 to 2026-12-05, JSON version of macau.csv."
+      description: "2475 Macau draws, 2020-03-07 to 2026-12-26, JSON version of macau.csv."
       path: data/macau.json
     - name: hkjc-csv
       title: Hong Kong Mark Six draw results (CSV)
-      description: "812 Hong Kong draws, 2020-01-02 to 2026-12-05. Fields issue, date, n1-n6, special, zodiac, colour wave, five elements."
+      description: "820 Hong Kong draws, 2020-01-02 to 2026-12-24. Fields issue, date, n1-n6, special, zodiac, colour wave, five elements."
       path: data/hkjc.csv
     - name: hkjc-json
       title: Hong Kong Mark Six draw results (JSON)
-      description: "812 Hong Kong draws, 2020-01-02 to 2026-12-05, JSON version of hkjc.csv."
+      description: "820 Hong Kong draws, 2020-01-02 to 2026-12-24, JSON version of hkjc.csv."
       path: data/hkjc.json
 ---
 
@@ -42,8 +42,8 @@ Macau & Hong Kong Mark Six historical draw results: numbers and per-number attri
 
 | 文件 File | 内容 Content | 记录 Records |
 |---|---|---|
-| `data/macau.csv` / `data/macau.json` | 澳门六合彩开奖记录 Macau draws | 2,454 期 (2020-03-07 ~ 2026-12-05) |
-| `data/hkjc.csv` / `data/hkjc.json` | 香港六合彩开奖记录 Hong Kong draws | 812 期 (2020-01-02 ~ 2026-12-05) |
+| `data/macau.csv` / `data/macau.json` | 澳门六合彩开奖记录 Macau draws | 2,475 期 (2020-03-07 ~ 2026-12-26) |
+| `data/hkjc.csv` / `data/hkjc.json` | 香港六合彩开奖记录 Hong Kong draws | 820 期 (2020-01-02 ~ 2026-12-24) |
 
 ## 在线预览 / Preview
 
